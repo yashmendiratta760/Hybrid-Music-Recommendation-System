@@ -1,0 +1,4 @@
+collab/
+content/
+__pycache__/
+*.pyc
